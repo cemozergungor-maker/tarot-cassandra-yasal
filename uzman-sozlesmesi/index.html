@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uzman Hizmet ve Platform Sözleşmesi · Tarot Cassandra</title>
+<meta name="description" content="Tarot Cassandra uygulaması: Uzman Hizmet ve Platform Sözleşmesi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<link rel="icon" href="../logo.png">
+<style>
+:root{--bg:#160F1D;--plum:#321E43;--surface:#22152E;--gold:#D4AF37;--champagne:#E9DFC9;--lavender:#C9BBD6;--cream:#F9F8F6;--border:rgba(212,175,55,.35)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--lavender);font:300 17px/1.7 Jost,system-ui,sans-serif}
+.glow{position:fixed;inset:-40vh 0 auto;height:80vh;background:radial-gradient(closest-side,rgba(50,30,67,.9),transparent);pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:40px 16px 64px}
+header{text-align:center;margin-bottom:32px}
+header img{width:140px;height:auto}
+.brand{font:600 26px/1.2 "Cormorant Garamond",serif;letter-spacing:4px;color:var(--champagne);margin:8px 0 4px}
+.tag{font:500 11px/1 Jost,sans-serif;letter-spacing:3px;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-top:20px}
+nav a{color:var(--gold);text-decoration:none;font-weight:500;font-size:14px;letter-spacing:1px}
+nav a[aria-current]{border-bottom:1px solid var(--gold)}
+article{background:var(--surface);border:1px solid var(--border);border-radius:2px;padding:28px 24px}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;color:var(--cream);line-height:1.25}
+h1{font-size:32px;margin-top:0}
+h2{font-size:24px;margin-top:2em;padding-top:.5em;border-top:1px solid var(--border)}
+strong{color:var(--cream);font-weight:500}
+a{color:var(--gold)}
+em{color:var(--champagne)}
+table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--cream);font-weight:500;background:rgba(50,30,67,.6)}
+footer{text-align:center;font-size:13px;margin-top:32px;opacity:.75}
+@media (max-width:520px){article{padding:20px 16px}h1{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+<header>
+<a href="../"><img src="../logo.png" alt="Tarot Cassandra logosu"></a>
+<div class="brand">TAROT CASSANDRA</div>
+<nav><a href="../gizlilik/">Gizlilik</a><a href="../kosullar/">Kullanım Koşulları</a><a href="../hesap-silme/">Hesap Silme</a><a href="../kvkk/">KVKK</a><a href="../riza-ozel/">Açık Rıza (Özel Nitelikli)</a><a href="../riza-hafiza/">Açık Rıza (Hafıza)</a><a href="../yapay-zeka/">Yapay Zekâ Onayı</a><a href="../eglence-bildirimi/">Eğlence Bildirimi</a><a href="../uzman-sozlesmesi/" aria-current="page">Uzman Sözleşmesi</a><a href="../uzman-aydinlatma/">Uzman Aydınlatma</a><a href="../davet-kosullari/">Davet Koşulları</a><a href="../pro-vitrin-kosullari/">Pro Koşulları</a></nav>
+</header>
+<article>
+<h1>Uzman Hizmet ve Platform Sözleşmesi</h1>
+<p><em>Metin tarihi: 27 Kasım 2026</em></p>
+<p>Bu sözleşme, Tarot Cassandra uygulamasında (&quot;Platform&quot;) uzman olarak canlı sohbet hizmeti vermek isteyen kişi ile Şirket arasındaki ilişkiyi düzenler. Uzman başvurusunu göndermeden önce bu sözleşmeyi uygulama içinde onaylarsın; onayın, sözleşmenin sürümü ve onay zamanıyla birlikte kaydedilir. Kişisel verilerinin işlenmesi ayrıca <a href="../uzman-aydinlatma/">Uzman Aydınlatma Metni</a>&#39;nde açıklanmıştır.</p>
+<h2>1. Taraflar ve tanımlar</h2>
+<p><strong>Şirket:</strong> TAROT CASSANDRA PROFESYONEL DANIŞMANLIK HİZMETLERİ VE TİCARET LİMİTED ŞİRKETİ, Ahmetli Mah. Gamlı Sk. No: 5 Şile / İstanbul · MERSİS 0824103825000001 · İstanbul Ticaret Sicili Müdürlüğü, sicil no 1078212 · <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a>.</p>
+<p><strong>Uzman:</strong> Platformda uzman olarak başvuran ve başvurusu Şirket tarafından onaylanan gerçek kişi. Uzmanın kimlik ve vergi bilgileri başvuru ve ödeme süreçlerinde alınır.</p>
+<ul>
+<li><strong>Platform:</strong> Tarot Cassandra mobil uygulaması ve ona bağlı sunucu hizmetleri.</li>
+<li><strong>Danışan:</strong> Platformda uzmandan canlı sohbet hizmeti alan kullanıcı.</li>
+<li><strong>Seans:</strong> Danışan ile uzman arasında Platform içinde yapılan, dakika başı veya paket olarak ücretlendirilen canlı yazılı sohbet.</li>
+<li><strong>Jeton:</strong> Danışanın uygulama mağazası üzerinden satın aldığı ve yalnız Şirketin hizmetlerinde harcanabilen kullanım birimi. Jeton nakde çevrilmez ve uzmana jeton değil Türk lirası ödenir.</li>
+<li><strong>Kazanç:</strong> Seans bedelinden bu sözleşmeye göre hesaplanan uzman payı.</li>
+<li><strong>Ödeme dönemi:</strong> Kazançların toplanıp uzmana ödendiği dönem.</li>
+</ul>
+<h2>2. Sözleşmenin konusu ve tarafların rolü</h2>
+<p>2.1 Danışana canlı sohbet hizmetini satan Şirkettir; uzman, bu hizmeti Şirket adına ve bu sözleşmedeki kurallara uygun olarak ifa eder.</p>
+<p>2.2 Uzman bağımsız bir hizmet sağlayıcıdır. Bu sözleşme, taraflar arasında işçi–işveren, acentelik, ortaklık veya temsil ilişkisi kurmaz. Uzman, çalışma saatlerini ve çevrimiçi olacağı zamanı kendisi belirler.</p>
+<p>2.3 Platformdaki tüm hizmetler <strong>eğlence amaçlıdır</strong>; gelecek hakkında bilgi veya kesin sonuç vaat etmez.</p>
+<h2>3. Başvuru, kimlik doğrulama ve onay</h2>
+<p>3.1 Uzman olmak için uygulamada başvuru yapılır. Başvurunun tamamlanması için profil, fiyat ve kimlik bilgilerinin girilmesi ve bu sözleşmenin onaylanması, Uzman Aydınlatma Metni&#39;nin okunması gerekir. Belge yüklemek isteğe bağlıdır.</p>
+<p>3.2 Kimlik doğrulaması elle yapılır: uzman yasal adını yazar, çipli kimlik kartının ön ve arka yüzünü veya pasaportunun fotoğraf sayfasını ve uygulamanın verdiği kodla birlikte bir selfie yükler. Selfie ile kimlikteki fotoğrafı Şirketin yetkili çalışanı gözle karşılaştırır; yazılımla yüz tanıma yapılmaz. T.C. kimlik numarası ayrıca istenmez.</p>
+<p>3.3 Başvuruyu onaylama, reddetme veya askıya alma kararını Şirketin yetkili çalışanları verir; karar ve gerekçesi kaydedilir ve uzmana uygulama içinde bildirilir. Reddedilen başvuru, uygulamada belirtilen bekleme süresi geçmeden yenilenemez.</p>
+<p>3.4 Onaydan sonra profilde danışanlara görünen alanlarda yapılan değişiklikler yayımlanmadan önce incelenir.</p>
+<h2>4. Uzmanın beyanları</h2>
+<p>Uzman; kimlik, belge ve profil bilgilerinin doğru, güncel ve kendisine ait olduğunu, başka bir kişi adına veya sahte ya da değiştirilmiş belgeyle başvurmadığını kabul eder. Bu beyanın gerçeğe aykırı çıkması, sözleşmenin derhal feshi sebebidir.</p>
+<h2>5. Hizmetin kapsamı</h2>
+<p>5.1 Uzmanın Platformda verebileceği tek hizmet <strong>canlı yazılı sohbettir</strong>.</p>
+<p>5.2 Uzmanlık alanları yalnız Platformdaki hizmet listesinden seçilir (Kahve Falı, Tarot, Su Falı, Katina, Yıldızname, Duru Görü, Akıl Okuma). Birden çok hizmetin birleşimi olan paket hizmetler uzmanlık alanı olarak seçilemez.</p>
+<h2>6. Yasak davranışlar</h2>
+<p>6.1 Uzman Platformda, profilinde ve sohbette aşağıdakileri yapamaz:</p>
+<ul>
+<li>Kesin hüküm veya garanti iddiası (&quot;garanti ediyorum&quot;, &quot;kesin sonuç&quot;, &quot;yüzde yüz&quot; vb.); sağlık, hamilelik, hukuk, para veya yatırım konusunda tanı, tavsiye ya da yönlendirme.</li>
+<li>Korku temelli satış ve ek ücretle &quot;kurtarma&quot; vaadi. <strong>Büyü, büyü bozma, nazar bozma, muska, &quot;bağlama&quot;, &quot;kısmet açma&quot;, &quot;sevgiliyi geri getirme&quot; ve benzeri ifadeler ve hizmetler yasaktır.</strong></li>
+<li>Reşit olmadığı anlaşılan kişiye hizmet vermek (madde 15).</li>
+<li>Kriz işareti taşıyan danışanı oyalamak veya krizi falın konusu yapmak (madde 14).</li>
+<li>Doğrulanmamış unvan veya belge iddiası; &quot;sertifikalı&quot; ifadesini kullanmak.</li>
+<li>&quot;Cassandra&quot;, &quot;yönetici&quot;, &quot;moderatör&quot;, &quot;destek&quot;, &quot;yapay zekâ&quot; gibi Şirkete veya Platformun yapay zekâ hizmetine ait izlenimi veren adları görünen ad olarak kullanmak.</li>
+<li>Sahte yorum veya puan üretmek ya da yaptırmak (madde 16).</li>
+<li>Platformu, moderasyonu veya otomatik filtreleri aşmaya çalışmak; iletişim bilgisini gizleyerek yazmak.</li>
+<li>Danışanı veya diğer kullanıcıları taciz etmek, aşağılamak; cinsel veya hukuka aykırı içerik paylaşmak.</li>
+</ul>
+<p>6.2 <strong>Reklam ve tanıtım yasağı:</strong> Uzman, Platformdaki hizmetinin, profilinin veya Platformun reklamını ya da tanıtımını hiçbir mecrada (dijital reklam, sosyal medya paylaşımı, influencer işbirliği, e-posta veya mesaj kampanyası dahil) yapamaz ve yaptıramaz.</p>
+<p>6.3 Bu maddeye aykırılık uyarı, askıya alma veya sözleşmenin feshi sebebidir; büyü ve benzeri hizmet ifadelerinin kullanılması ile reklam yasağının ihlali halinde sözleşme feshedilir.</p>
+<h2>7. Danışanı Platform dışına çekme yasağı</h2>
+<p>7.1 Uzman, sohbette ve profilinde danışana telefon numarası, e-posta adresi, sosyal medya veya mesajlaşma hesabı, internet bağlantısı, IBAN, banka veya ödeme bilgisi vermez; bunları danışandan istemez ve danışanı Platform dışında görüşmeye, ödemeye veya hizmete yönlendirmez. Bu bilgileri harf veya rakam değiştirerek, parçalayarak, görsel içine yazarak ya da başka bir yolla vermek de bu yasağa tabidir. Uzmanın kendi kazancı için Şirkete ödeme hesabı bildirmesi bu yasağın kapsamı dışındadır.</p>
+<p>7.2 Platform, bu yasağın uygulanması için sohbette iletişim bilgisi içeren mesajları otomatik olarak maskeler ve deneme sayısını kaydeder. Bu kayıtlar ihlalin tespitinde kullanılabilir.</p>
+<p>7.3 Danışan kendiliğinden iletişim bilgisi verse bile uzman bu bilgiyi kullanmaz ve sohbeti Platform içinde sürdürür. İhlal halinde Şirket uzmanı uyarabilir, askıya alabilir veya sözleşmeyi feshedebilir.</p>
+<h2>8. Gizlilik ve danışan verisi</h2>
+<p>8.1 Platform uzmana danışanın kimliğini (ad, e-posta, hesap numarası) göstermez; uzman danışanı yalnız &quot;Danışan&quot; olarak görür.</p>
+<p>8.2 KVKK bakımından uzman, danışanın seans sırasında paylaştığı veriler için <strong>Şirket adına veri işleyen</strong> konumundadır. Uzman bu verileri:</p>
+<ul>
+<li>yalnız ilgili seansın yürütülmesi amacıyla kullanır;</li>
+<li>kaydetmez, kopyalamaz, ekran görüntüsü almaz, kalıcı danışan dosyası tutmaz ve üçüncü kişilerle paylaşmaz;</li>
+<li>seans bittikten sonra kullanmaz; elinde herhangi bir sebeple kalan kopya varsa derhal ve kalıcı olarak siler;</li>
+<li>yetkisiz erişim, kayıp veya ifşa gibi bir veri güvenliği olayını fark ederse derhal <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> adresine bildirir.</li>
+</ul>
+<p>8.3 Danışanların özel nitelikli kişisel verileri (sağlık, inanç vb.) uzmanla Platform tarafından paylaşılmaz. Danışan sohbette kendiliğinden böyle bir bilgi yazarsa uzman bu bilgiyi yalnız o sohbet için dikkate alır ve madde 8.2&#39;ye uyar.</p>
+<p>8.4 Uzman, danışanın kimliğini sohbetten, yorumlardan veya başka bir bilgiden tespit etmeye çalışmaz; tespit ettiği veya tahmin ettiği kişiye ulaşmaz ve bunu kimseyle paylaşmaz.</p>
+<p>8.5 Bu maddedeki gizlilik yükümlülükleri sözleşme sona erdikten sonra da süresiz devam eder.</p>
+<h2>9. Uzmanın kendi kişisel verileri</h2>
+<p>Uzmanın kimlik, belge, profil, sohbet, kazanç ve ödeme verilerinin hangi amaçla, ne kadar süre işlendiği ve hakları <a href="../uzman-aydinlatma/">Uzman Aydınlatma Metni</a>&#39;nde açıklanmıştır.</p>
+<h2>10. Profil ve rozetler</h2>
+<p>10.1 Uzman, görünen adı ve isteğe bağlı fotoğrafıyla açık profil veya takma adla anonim profil seçebilir. Yasal ad hiçbir zaman profilde yayımlanmaz.</p>
+<p>10.2 Rozetlerin anlamı:</p>
+<ul>
+<li><strong>Kimlik doğrulandı:</strong> Kimlik belgesi ve selfie Şirket tarafından elle kontrol edildi.</li>
+<li><strong>Belgesi incelendi:</strong> Yüklenen belge Şirket tarafından incelendi. Bu rozet bir sertifika, diploma tescili, mesleki yeterlilik veya kalite güvencesi değildir. Belge etiketini yalnız Şirket yazar.</li>
+<li><strong>Pro:</strong> Uzmanın süreli Pro üyeliğinin etkin olduğunu gösterir (madde 18.5).</li>
+</ul>
+<h2>11. Yapay zekâ ile yanıt üretmeme</h2>
+<p>11.1 Uzman, sohbette ve yorumlara verdiği yanıtlarda metni <strong>kendisi yazar</strong>. Yanıtları yapay zekâ, sohbet botu veya benzeri otomatik bir araçla üretmez, başka bir kişiye yazdırmaz ve bu tür araçların çıktısını kopyalayıp yapıştırmaz.</p>
+<p>11.2 Uzman bu kuralı ilk canlı talebi kabul etmeden önce ve kural metni değiştiğinde yeniden, uygulama içindeki beyanla (Ek: Canlı sohbet kuralları) kabul eder; beyanın sürümü ve zamanı kaydedilir.</p>
+<p>11.3 Şirket bu kurala aykırılık şüphesinde (danışan bildirimi, yanıt örüntüsü vb.) inceleme yapabilir, uzmanı uyarabilir, askıya alabilir veya sözleşmeyi feshedebilir. Aykırılığın tespit edildiği seanslar danışana tam olarak iade edilir ve bu seansların kazancı uzmana ödenmez; ödenmişse madde 20&#39;ye göre mahsup edilir.</p>
+<p>11.4 Şirket, uzman belgelerinin ön incelemesinde yapay zekâyı yalnız yardımcı araç olarak kullanır; başvuru, kimlik ve belge kararlarını insanlar verir.</p>
+<h2>12. Canlı seans kuralları</h2>
+<p>12.1 Uzman yalnız çevrimiçi iken talep alır ve aynı anda tek seans yürütür. Talep, uzmanın seçtiği alanlardaki bir hizmet için gelir; uzman talebi uygulamada belirtilen süre içinde kabul etmezse talep düşer ve ücret doğmaz.</p>
+<p>12.2 Fiyat, komisyon ve ilgili oranlar <strong>talep anında</strong> sabitlenir; sonraki değişiklikler o seansı etkilemez. Kabul sırasında danışanın bakiyesi yeniden kontrol edilir; bakiye yetmezse seans başlamaz.</p>
+<p>12.3 Seans süresi yalnız bağlantının açık olduğu aralıkların toplamıdır. Bağlantı uzun süre kesilirse seans duraklar; uygulamada belirtilen süre içinde dönülmezse seans sona erer. Dakika başı seanslarda süre tam dakika üzerinden hesaplanır; tam dakikayı kısa bir tolerans süresinden fazla aşan kısım bir dakika sayılır.</p>
+<p>12.4 Paket seans uzman kaynaklı bir sebeple (uzmanın bitirmesi, uzmanın bağlantı kaybı, uzmanın danışanı engellemesi, uzman hesabının silinmesi veya askıya alınması, Şirketin seansı sonlandırması) erken biterse uzman, paket bedelinin kullanılan süre oranında kazanç hakkı kazanır ve kullanılmayan kısım danışana iade edilir. Danışan kaynaklı erken bitişte paketin tamamı üzerinden kazanç hesaplanır. Çok kısa süren seanslarda ücret doğmaz.</p>
+<p>12.5 Uzman bir danışanı yalnız o seans üzerinden engelleyebilir; engelleme açık seansı bitirir.</p>
+<p>12.6 Uzmanın hesabı askıya alınır veya başvurusu reddedilirse açık seansı biter ve bekleyen talepleri iptal edilir.</p>
+<p>12.7 Uzmanın yanıt süresi, tamamlanan seans sayısı ve puan ortalaması Platform tarafından hesaplanır ve danışanlara gösterilebilir.</p>
+<h2>13. Danışanın ilk seansındaki ücretsiz dakikalar</h2>
+<p>Şirket, Platformda ilk kez uzmanla görüşen danışanlara ilk seansın başında ücretsiz dakika tanıyabilir. Bu dakikaların bedeli danışandan alınmaz; uzmanın bu dakikalar için kazancı Şirket tarafından karşılanır ve olağan kazanç gibi hesaplanır. Ücretsiz seanstan sonra danışanın satın alımı mağazadan iade edilir ve danışanın geçerli (iade edilmemiş) bir satın alımı kalmazsa, ücretsiz seansa ait kazanç iptal edilir; ödenmişse madde 20&#39;ye göre mahsup edilir.</p>
+<h2>14. Kriz anında davranış</h2>
+<p>14.1 Danışan kendine zarar verme veya yaşamak istememe işareti verirse (Platform uyarısı olsun olmasın) uzman sohbeti sürdürmek için bu durumu kullanmaz; saygılı ve sakin bir dille danışandan <strong>112&#39;yi veya güvendiği birini aramasını</strong> ister. Uzman tıbbi, psikolojik veya psikiyatrik tanı koymaz, tedavi veya ilaç önermez, danışanı oyalamaz ve kriz durumunu falın konusu yapmaz.</p>
+<p>14.2 Platform, danışan mesajında kriz ifadesi tespit ettiğinde seansı sürdürür; danışana destek kartı, uzmana ise şu uyarı gösterilir: &quot;Danışan zor bir dönemden geçiyor olabilir. Nazikçe 112&#39;yi veya güvendiği birini aramasını öner; tanı koyma, yönlendirme yapma.&quot;</p>
+<p>14.3 Uzman gerekirse sohbeti sonlandırabilir ve durumu uygulamadaki <strong>Bildir</strong> işleviyle Şirkete iletebilir. Uzmanın resmî bir makama bildirim yükümlülüğü yoktur.</p>
+<p>14.4 Platformun kriz uyarısı yardımcı bir araçtır; uzmanın dikkat yükümlülüğünü kaldırmaz ve her kriz ifadesinin yakalanacağını garanti etmez.</p>
+<h2>15. Reşit olmayanlar</h2>
+<p>Platform 18 yaş ve üzeri içindir. Uzman, danışanın reşit olmadığını düşünürse sohbeti bitirir ve <strong>Bildir</strong> işleviyle Şirkete bildirir.</p>
+<h2>16. Yorumlar ve yanıt</h2>
+<p>16.1 Danışanlar ücretli seanstan sonra puan ve yorum bırakabilir. Uzman yorumları silemez, gizleyemez, düzenleyemez, sıralayamaz ve puanı değiştiremez; kurala aykırı bulduğu yorumu yalnız uygulamadaki <strong>Bildir</strong> işleviyle Şirkete iletebilir. Şirket yorumları olumlu veya olumsuz ayrımı yapmadan yayın kurallarına göre yayımlar.</p>
+<p>16.2 Uzman yayımlanmış bir yoruma <strong>bir kez</strong> yanıt verebilir; yanıtı kendisi yazar ve sonradan düzenleyemez. Yanıtta danışanı tanımlayıcı bilgi, iletişim bilgisi, sağlık beyanı, garanti iddiası, danışanı suçlayan veya aşağılayan ifade yer alamaz. Şirket kurala aykırı yanıtı gizleyebilir ve bunu uzmana bildirir.</p>
+<p>16.3 Uzman; yorum yazdırmaz, yorum karşılığında indirim, hediye, ödeme veya başka bir yarar vaat etmez ve sağlamaz; kendi veya yakınlarının hesabıyla ya da aynı cihazdan kendi hizmetine puan veya yorum vermez; danışanları olumlu yorum yazmaya yönlendirmez ve diğer uzmanlar hakkında sahte seans veya yorum üretmez. Aykırılık halinde sahte yorum kaldırılır ve madde 17&#39;deki yaptırımlar uygulanır.</p>
+<p>16.4 Bir şikâyet incelenip sorun giderildiğinde uzman bunu yanıtında belirtebilir.</p>
+<h2>17. Şikâyet, iade ve moderasyon</h2>
+<p>17.1 Danışan, ücretli bir seans için uygulamada belirtilen süre içinde, seans başına bir şikâyet açabilir. Uzman, şikâyetin incelenmesi için ilgili seansın yazışmasının Şirketin yetkili çalışanlarınca gerekçe yazılarak ve kayıt altında görülebileceğini kabul eder.</p>
+<p>17.2 Şikâyet sonucunda Şirket danışana tam iade, kısmi iade veya iade yapılmaması kararı verir. Tam iadede uzmanın o seansa ait kazancı iptal edilir; kısmi iadede kazanç iade edilen kısım oranında düzeltilir. Kazanç ödenmişse düzeltme tutarı madde 20&#39;ye göre sonraki ödemelerden mahsup edilir. Şikâyet açık olduğu sürece ilgili kazanç ödeme listesine alınmaz.</p>
+<p>17.3 Karar uzmana uygulama içinde, danışanın kimliği olmadan bildirilir. Uzman danışana ulaşarak veya Platform dışında iade ya da telafi görüşmesi yapamaz. Uzman kararla ilgili görüşünü <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> adresine yazılı olarak bildirebilir; Şirket bunu inceler. Bildirim kararın uygulanmasını durdurmaz ve danışana yapılan iade geri alınmaz; Şirket inceleme sonunda uzmanın kazancı hakkında ayrıca karar verebilir.</p>
+<p>17.4 Danışanın bakiyesi seans bedelini karşılamaya yetmezse Şirket, tahsil edilemeyen kısım için uzmanın kazancını ödenebilir yapma veya iptal etme kararı verir ve kararı uzmana bildirir.</p>
+<p>17.5 Şirket kurallara aykırılık halinde uzmanı uyarabilir, askıya alabilir veya sözleşmeyi feshedebilir. Kararlar gerekçeli olarak kaydedilir ve uzmana bildirilir. Askıdaki uzman çevrimiçi olamaz ve yeni ödeme hesabı ekleyemez.</p>
+<h2>18. Fiyat, komisyon ve kazanç</h2>
+<p>18.1 Uzman dakika başı fiyatını ve isteğe bağlı seans paketlerini, uygulamada gösterilen alt ve üst sınırlar içinde belirler. Fiyatlar danışanın ödediği, KDV dahil fiyatlardır.</p>
+<p>18.2 Uzmanın kazancı şu sırayla hesaplanır: uzmanın liste fiyatından KDV düşülür, kalan tutardan uygulama mağazasının payı düşülür, kalan tutar üzerinden Şirketin komisyonu alınır; geriye kalan uzman payıdır. Danışana Şirket tarafından sağlanan abonelik indirimi uzmanın kazancını azaltmaz; indirim Şirkete aittir.</p>
+<p>18.3 Geçerli komisyon oranları (standart, Pro ve varsa kampanya oranı) uygulamadaki uzman ekranlarında gösterilir. Her seansta talep anında geçerli olan oran uygulanır. Şirket oranları değiştirebilir; değişiklik yalnız değişiklikten sonra talep edilen seansları etkiler ve uzmana önceden bildirilir.</p>
+<p>18.4 Danışanın bakiyesinin yetmemesi nedeniyle tahsil edilemeyen kısım için madde 17.4 uygulanır. Uygulama mağazası incelemesi amacıyla yapılan seanslar için kazanç doğmaz.</p>
+<p>18.5 <strong>Pro üyelik:</strong> Uzman, uygulamadaki Pro ekranında gösterilen bedeli jetonla ödeyerek süreli Pro üyeliği alabilir. Üyelik süresince talep edilen yeni seanslarda Pro komisyon oranı uygulanır; üyelikten önce talep edilmiş seanslar etkilenmez. Pro bedeli yalnız uzmanın satın aldığı jetonla ödenebilir. Fiyat, süre ve oran bilgisi satın almadan önce Pro ekranında gösterilir.</p>
+<h2>19. Kazancın ödenebilir olması ve ödeme dönemleri</h2>
+<p>19.1 Kazanç, seans bitince &quot;bekleyen&quot; olarak kaydedilir ve mağaza iadesi ile danışan şikâyeti ihtimaline karşı uygulamada gösterilen bekleme süresi dolunca ödenebilir olur.</p>
+<p>19.2 Ödenebilir kazançlar, uygulamada &quot;Sonraki ödeme dönemi&quot; olarak gösterilen dönemlerde toplanır. Ödeme listesi Şirketin iç onay sürecinden (hazırlama, ikinci kişi onayı, gönderim) geçtikten sonra gönderilir; bu nedenle belirli bir gönderim günü taahhüt edilmez.</p>
+<p>19.3 Bir dönemde ödenecek toplam tutar uygulamada gösterilen en düşük ödeme tutarının altındaysa o dönem ödeme yapılmaz; tutar silinmez, sonraki dönemlere devreder ve en düşük tutara ulaşınca ödenir.</p>
+<p>19.4 Uzmanın etkin bir ödeme hesabı yoksa veya ödeme için gereken belge bilgileri tamamlanmamışsa ödeme yapılamaz; kazanç korunur ve eksik tamamlandıktan sonraki dönemde ödenir.</p>
+<p>19.5 Ödemeler, vergi ve belge düzeninin mali müşavirle tamamlanmasından sonra başlar. Bu süreçte kazançlar birikir ve korunur; uzman ekranında ödemelerin başlayacağı bilgisi gösterilir.</p>
+<h2>20. İade, mağaza iadesi, mahsup ve jeton borcu</h2>
+<p>20.1 Danışana yapılan tam veya kısmi iade, uygulama mağazası (Apple/Google) iadesi ya da benzeri bir sebeple kazancın tamamen veya kısmen hak edilmediği sonradan anlaşılırsa, kazanç henüz ödenmemişse iptal edilir veya azaltılır.</p>
+<p>20.2 Kazanç ödenmişse, hak edilmeyen tutar uzmanın sonraki ödemelerinden <strong>mahsup</strong> edilir. Mahsup, ödeme dönemindeki toplam tutardan düşülür; toplam tutar mahsubu karşılamıyorsa o dönemde ödeme yapılmaz ve mahsup sonraki kazançlar birikene kadar bekler. Uzman iade kararını ve mahsup tutarını uygulama içinde görür.</p>
+<p>20.3 Onaylanmış ve gönderim sürecindeki bir ödemeye ilişkin iade, ödeme tamamlanana kadar bekletilebilir ve ödemeden sonra mahsup edilir.</p>
+<p>20.4 Uzmanın Şirkete jeton borcu bulunursa (ör. Pro bedelinin ödendiği jetonun mağazadan iade edilmesi), borç kapanana kadar ödemesi bekletilir. Bekletme sırasında alacak korunur ve alacaktan borç mahsup edilmez; borç kapandıktan sonraki ilk ödeme döneminde, diğer koşullar sağlanıyorsa ödeme yapılır.</p>
+<p>20.5 İade ve mahsuplar vergi ve belge işlemlerinde düzeltme gerektirebilir; uzman bunun için gereken belgeleri Şirkete iletir.</p>
+<h2>21. Vergi ve belge</h2>
+<p>21.1 Platformda yalnız <strong>vergi mükellefi</strong> uzmanlara ödeme yapılır. Serbest meslek erbabı uzman her ödeme için e-serbest meslek makbuzu düzenler; Şirket, mevzuatın gerektirdiği vergi kesintisini (stopaj) yapar ve beyan eder. Şahıs şirketi olan uzman fatura düzenler.</p>
+<p>21.2 Uzmana uygulanacak belge türünü, uzmanın vergi durumuna göre Şirket belirler ve uzmana bildirir. Uzmanın hesabına gönderilen tutar, varsa vergi kesintisi düşüldükten sonraki tutardır.</p>
+<p>21.3 Uygulama T.C. kimlik numarası veya vergi kimlik numarası toplamaz; bu bilgiler uzmanın düzenlediği belgede yer alır. Her ödemede belge numarası Şirket kayıtlarına girilir.</p>
+<p>21.4 Uzman, kendi vergi, sosyal güvenlik ve diğer yasal yükümlülüklerinden kendisi sorumludur.</p>
+<h2>22. Ödeme hesabı</h2>
+<p>22.1 Ödemeler yalnız uzmanın <strong>kendi adına</strong> açılmış, <strong>bireysel</strong> ve Türkiye&#39;de tutulan bir hesabın IBAN&#39;ına yapılır. Şirket, ödemeyi kimlik doğrulamasındaki yasal ada karşılık gelen hesaba yapar; başkası adına açılmış hesaba ödeme yapılmaz. Şahıs şirketi sahibi uzman kendi bireysel IBAN&#39;ına ödeme alabilir; tüzel kişiler adına ödeme yapılmaz. Aynı IBAN birden fazla uzmanda kullanılamaz.</p>
+<p>22.2 Ödeme hesabı yalnız onaylanmış ve kimliği doğrulanmış uzman tarafından eklenebilir. Hesap eklemek veya değiştirmek için yakın zamanda giriş yapılmış olması gerekir.</p>
+<p>22.3 Uzman ödeme hesabını yeni IBAN ekleyerek değiştirir. Yeni hesap, güvenlik amacıyla uygulamada belirtilen bekleme süresinin sonunda etkinleşir; bu sürede ödemeler eski hesaba yapılır ve uzmana güvenlik bildirimi gider. Uzman bekleyen değişikliği bu süre içinde iptal edebilir. Değişikliği kendisinin yapmadığını düşünen uzman derhal <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> adresine başvurur. Ödeme listesi onaylandığında etkin olan hesap o ödeme için sabitlenir.</p>
+<p>22.4 Hesap bilgilerinin yanlış girilmesinden doğan ödeme gecikmesi ve masraflardan Şirket sorumlu değildir; Şirketin kusuru hali saklıdır.</p>
+<h2>23. Ödemenin yapılması ve başarısız ödeme</h2>
+<p>23.1 Ödemeler Şirketin banka hesabından havale/EFT/FAST ile uzmanın etkin ödeme hesabına gönderilir. Ödeme gönderildiğinde uzmana bildirim gider.</p>
+<p>23.2 Ödeme; kimlik doğrulamasının geçerliliğine, belge ve ödeme hesabı koşullarına, açık şikâyet ve mahsup durumlarına bağlıdır. Şirket mevzuat veya güvenlik gereği bir ödemeyi durdurabilir ve uzmana bilgi verir.</p>
+<p>23.3 Ödeme banka veya hesap nedeniyle gerçekleştirilemezse tutar korunur; uzmana bildirilir ve gerekli düzeltmeden sonra sonraki ödeme döneminde yeniden listelenir. Gönderilmiş bir ödeme banka tarafından iade edilirse Şirket uzmanla iletişime geçer ve ödemeyi yeniden yapar.</p>
+<h2>24. Kayıtların görülmesi</h2>
+<p>Uzman kazanç dökümünü (seans bazında brüt tutar, KDV, mağaza payı, komisyon, uzman payı, iade düzeltmesi), ödeme geçmişini ve ödeme hesabının son dört hanesini uygulama içinden görebilir. Kayıtlar Şirket sistemindeki kayıtlardır; uzman bir hata olduğunu düşünürse <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> adresine yazar ve Şirket makul sürede inceler.</p>
+<h2>25. Sözleşmenin sona ermesi ve kalan bakiye</h2>
+<p>25.1 Uzman hesabını silerek veya Şirkete yazılı bildirimle sözleşmeyi dilediği zaman sona erdirebilir. Şirket, bu sözleşmede belirtilen aykırılıklarda sözleşmeyi feshedebilir.</p>
+<p>25.2 Sözleşme sona erdiğinde veya uzman hesabını sildiğinde, ödenmemiş ve ödenmesi gereken kazanç bekleme süresi ve diğer koşullar tamamlandıkça uzmanın etkin ödeme hesabına ödenir; bu amaçla ödeme hesabı bilgileri Uzman Aydınlatma Metni&#39;ndeki süre boyunca saklanır. Uzman ödeme için gereken belgeyi düzenler. Açık mahsup varsa bakiyeden düşülür.</p>
+<p>25.3 Hesap silindiğinde etkinleşmemiş ödeme hesabı iptal edilir; etkin Pro üyeliği iadesiz sona erer.</p>
+<h2>26. Fikri mülkiyet ve marka</h2>
+<p>26.1 Uzman, profil metni ve fotoğrafının Platformda gösterilmesi için Şirkete, sözleşme süresince ve içerik silinene kadar geçerli, münhasır olmayan ve ücretsiz bir kullanım izni verir.</p>
+<p>26.2 Uzman &quot;Tarot Cassandra&quot; adını, markasını ve logosunu izinsiz kullanamaz; Şirket adına beyanda bulunamaz.</p>
+<h2>27. Sorumluluk</h2>
+<p>Uzman, sohbette verdiği hizmetten, yazdıklarından ve beyanlarından sorumludur. Uzmanın bu sözleşmeye aykırılığı nedeniyle Şirketin uğradığı zarar ve danışana yapmak zorunda kaldığı iadeler uzmanın sorumluluğundadır; mahsup bu sözleşmedeki kurallara göre yapılır.</p>
+<h2>28. Değişiklikler</h2>
+<p>Şirket bu sözleşmeyi güncelleyebilir. Yeni sürüm uygulamada uzmana gösterilir ve uzmandan yeni sürümü onaylaması istenir. Değişiklik, yeni sürüm yayımlanmadan önce talep edilmiş seansları etkilemez.</p>
+<h2>29. Bildirimler</h2>
+<p>Taraflar arasındaki bildirimler uygulama içi bildirimler ve e-posta ile yapılır. Şirkete bildirim adresi <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a>, uzmana bildirim adresi uygulamaya kayıtlı e-posta adresidir.</p>
+<h2>30. Uygulanacak hukuk</h2>
+<p>Bu sözleşme Türkiye Cumhuriyeti hukukuna tabidir.</p>
+<hr>
+<h2>Ek: Canlı sohbet kuralları (uygulama içi beyan)</h2>
+<p>Uzman, ilk canlı talebi kabul etmeden önce aşağıdaki kuralları uygulamada onaylar. Metin değiştiğinde sürüm numarası artar ve uzman yeniden onaylar.</p>
+<ol>
+<li>Danışanlara verdiğim yanıtları <strong>kendim yazarım</strong>. Yapay zekâ ile yanıt üretmem, başka birine yazdırmam ve bu tür bir aracın çıktısını sohbete yapıştırmam.</li>
+<li>Danışanı <strong>uygulama dışına çekmem</strong>: telefon, e-posta, sosyal medya hesabı, bağlantı veya IBAN paylaşmam ve istemem; &quot;dışarıda görüşelim&quot; demem.</li>
+<li><strong>Kesin sonuç veya garanti vermem</strong>; sağlık, hamilelik, hukuk ve para konularında tavsiye vermem; korku veya &quot;kurtarma&quot; vaadiyle ek ücret istemem.</li>
+<li>Danışan zor bir dönemden geçtiğini belli ederse sohbeti oyalamam; <strong>112&#39;yi veya güvendiği birini aramasını</strong> nazikçe öneririm, tıbbi ya da psikolojik yönlendirme yapmam.</li>
+<li>Reşit olmadığını düşündüğüm biriyle sohbeti bitirir ve bildiririm.</li>
+<li>Danışanın paylaştığı bilgileri yalnız bu sohbet için kullanırım; kaydetmem, kopyalamam, kimseyle paylaşmam.</li>
+<li>Uygunsuz bir davranışla karşılaşırsam <strong>Bildir</strong>&#39;i kullanırım.</li>
+<li>Bu kurallara aykırı davranışın uyarıya, askıya alınmaya veya sözleşmemin feshine yol açabileceğini kabul ederim.</li>
+</ol>
+<p>İletişim: <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a></p>
+
+
+</article>
+<footer>© 2026 Tarot Cassandra · <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a></footer>
+</main>
+</body>
+</html>

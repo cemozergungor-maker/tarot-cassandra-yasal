@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uzman Aydınlatma Metni · Tarot Cassandra</title>
+<meta name="description" content="Tarot Cassandra uygulaması: Uzman Aydınlatma Metni">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<link rel="icon" href="../logo.png">
+<style>
+:root{--bg:#160F1D;--plum:#321E43;--surface:#22152E;--gold:#D4AF37;--champagne:#E9DFC9;--lavender:#C9BBD6;--cream:#F9F8F6;--border:rgba(212,175,55,.35)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--lavender);font:300 17px/1.7 Jost,system-ui,sans-serif}
+.glow{position:fixed;inset:-40vh 0 auto;height:80vh;background:radial-gradient(closest-side,rgba(50,30,67,.9),transparent);pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:40px 16px 64px}
+header{text-align:center;margin-bottom:32px}
+header img{width:140px;height:auto}
+.brand{font:600 26px/1.2 "Cormorant Garamond",serif;letter-spacing:4px;color:var(--champagne);margin:8px 0 4px}
+.tag{font:500 11px/1 Jost,sans-serif;letter-spacing:3px;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-top:20px}
+nav a{color:var(--gold);text-decoration:none;font-weight:500;font-size:14px;letter-spacing:1px}
+nav a[aria-current]{border-bottom:1px solid var(--gold)}
+article{background:var(--surface);border:1px solid var(--border);border-radius:2px;padding:28px 24px}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;color:var(--cream);line-height:1.25}
+h1{font-size:32px;margin-top:0}
+h2{font-size:24px;margin-top:2em;padding-top:.5em;border-top:1px solid var(--border)}
+strong{color:var(--cream);font-weight:500}
+a{color:var(--gold)}
+em{color:var(--champagne)}
+table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--cream);font-weight:500;background:rgba(50,30,67,.6)}
+footer{text-align:center;font-size:13px;margin-top:32px;opacity:.75}
+@media (max-width:520px){article{padding:20px 16px}h1{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+<header>
+<a href="../"><img src="../logo.png" alt="Tarot Cassandra logosu"></a>
+<div class="brand">TAROT CASSANDRA</div>
+<nav><a href="../gizlilik/">Gizlilik</a><a href="../kosullar/">Kullanım Koşulları</a><a href="../hesap-silme/">Hesap Silme</a><a href="../kvkk/">KVKK</a><a href="../riza-ozel/">Açık Rıza (Özel Nitelikli)</a><a href="../riza-hafiza/">Açık Rıza (Hafıza)</a><a href="../yapay-zeka/">Yapay Zekâ Onayı</a><a href="../eglence-bildirimi/">Eğlence Bildirimi</a><a href="../uzman-sozlesmesi/">Uzman Sözleşmesi</a><a href="../uzman-aydinlatma/" aria-current="page">Uzman Aydınlatma</a><a href="../davet-kosullari/">Davet Koşulları</a><a href="../pro-vitrin-kosullari/">Pro Koşulları</a></nav>
+</header>
+<article>
+<h1>Uzman Adayları ve Uzmanlar İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni</h1>
+<p><em>Metin tarihi: 27 Kasım 2026</em></p>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (&quot;KVKK&quot;) md. 10 uyarınca hazırlanmıştır. Bu metin, Tarot Cassandra&#39;da <strong>uzman olarak başvurduğunda veya uzman olarak hizmet verdiğinde</strong> kişisel verilerinin nasıl işlendiğini açıklar. Danışan olarak kullanımın için <a href="../kvkk/">KVKK Aydınlatma Metni</a> ve <a href="../gizlilik/">Gizlilik Politikası</a> geçerlidir. Uzmanlık ilişkisinin kuralları <a href="../uzman-sozlesmesi/">Uzman Hizmet ve Platform Sözleşmesi</a>&#39;ndedir. Aydınlatma bir rıza değildir; uygulamada bu metni okuduğunu onaylarsın.</p>
+<h2>1. Veri sorumlusu</h2>
+<ul>
+<li><strong>Unvan:</strong> TAROT CASSANDRA PROFESYONEL DANIŞMANLIK HİZMETLERİ VE TİCARET LİMİTED ŞİRKETİ (&quot;Şirket&quot;)</li>
+<li><strong>Adres:</strong> Ahmetli Mah. Gamlı Sk. No: 5 Şile / İstanbul</li>
+<li><strong>MERSİS:</strong> 0824103825000001 · <strong>Ticaret sicili:</strong> İstanbul, 1078212</li>
+<li><strong>E-posta:</strong> <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> · <strong>Telefon:</strong> +905535067012</li>
+<li><strong>VERBİS:</strong> Şirket, Kurul&#39;un belirlediği çalışan sayısı ve mali eşiklerin altında kaldığı için sicile kayıt yükümlülüğünden muaftır; bu durum her yıl yeniden kontrol edilir.</li>
+</ul>
+<h2>2. İşlenen veriler, amaçlar ve hukuki sebepler</h2>
+<h3>2.1 Başvuru, kimlik ve profil</h3>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Nasıl alınır</th>
+<th>Amaç</th>
+<th>Hukuki sebep</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Hesap bilgileri</strong> (e-posta, hesap kimliği)</td>
+<td>Giriş sırasında</td>
+<td>Başvurunun ve uzman hesabının yönetimi</td>
+<td>Sözleşmenin kurulması ve ifası (md. 5/2-c)</td>
+</tr>
+<tr>
+<td><strong>Yasal ad ve soyad</strong>, <strong>belge türü</strong> (çipli kimlik kartı / pasaport)</td>
+<td>Kimlik ekranında sen yazarsın ve seçersin</td>
+<td>Kimlik doğrulama; ödemenin yasal adına yapılması</td>
+<td>Sözleşmenin kurulması ve ifası (md. 5/2-c); meşru menfaat: sahte hesap ve dolandırıcılığın önlenmesi (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Kimlik belgesi görüntüleri</strong> (kimlik kartının ön ve arka yüzü veya pasaportun fotoğraf sayfası; görüntüdeki ad, doğum tarihi, fotoğraf, geçerlilik tarihi ve kapatmadıysan kimlik numarası)</td>
+<td>Kamera veya galeri</td>
+<td>Kişinin, belgenin geçerliliğinin ve reşitliğin kontrolü</td>
+<td>Sözleşmenin kurulması (md. 5/2-c); meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Selfie</strong> (kimlik belgesini ve 6 haneli kodu tutarken) ve <strong>selfie kodu</strong></td>
+<td>Yalnız kamera; kod sistem tarafından üretilir</td>
+<td>Belgedeki kişinin başvuran olduğunun kontrolü</td>
+<td>Sözleşmenin kurulması (md. 5/2-c); meşru menfaat (md. 5/2-f). Karşılaştırmayı yetkili bir kişi gözle yapar; yazılımla yüz verisi çıkarılmaz</td>
+</tr>
+<tr>
+<td><strong>Doğrulama kaydı</strong> (karar, gerekçe, karar veren yetkili ve zaman; ad eşleşmesi, yüz eşleşmesi, kodun görünmesi, belgenin geçerliliği ve reşitlik kontrolleri)</td>
+<td>Karar sırasında</td>
+<td>Karar kaydı, denetim, uyuşmazlıkta ispat</td>
+<td>Hakkın tesisi, kullanılması veya korunması (md. 5/2-e); meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Belgeler</strong> (sertifika, diploma, kurs, üyelik; belgeyi veren, başlık, veriliş tarihi; en çok 3 fotoğraf)</td>
+<td>Sen yüklersin (isteğe bağlı)</td>
+<td>&quot;Belgesi incelendi&quot; rozeti için inceleme</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+<tr>
+<td><strong>Belge ön kontrol sonucu</strong> (puan, not, tutarlılık işaretleri, belgeyi veren kurum için bakılan web kaynakları, belgede ad görünüp görünmediği, kullanılan model ve maliyet kaydı)</td>
+<td>Yapay zekâ üretir (§4)</td>
+<td>Moderatöre yardımcı ön işaret</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Belge kararı</strong> (onay/ret, ret gerekçesi, profilde görünen belge etiketi)</td>
+<td>Yetkili çalışan yazar</td>
+<td>Rozet kararı</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+<tr>
+<td><strong>Profil bilgileri</strong> (görünüm şekli, görünen ad, isteğe bağlı fotoğraf, uzmanlık alanları, diller, deneyim yılı, tanıtım, çalışma saatleri, dakika başı fiyat ve paketler) ve onay bekleyen değişiklikler</td>
+<td>Sen yazarsın</td>
+<td>Profilinin danışanlara gösterilmesi</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+<tr>
+<td><strong>Çevrimiçi durum ve son görülme zamanı</strong></td>
+<td>Çevrimiçi anahtarın ve uygulama açıkken düzenli sinyal</td>
+<td>Danışanlara çevrimiçi/çevrimdışı gösterimi; talep yönlendirme</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+</tbody></table>
+<p><strong>T.C. kimlik numarası ayrıca istenmez ve ayrı bir alana yazılmaz.</strong> Uygulama, kimlik kartındaki numarayı bir kâğıtla kapatabileceğini söyler (ad, doğum tarihi, fotoğraf ve geçerlilik tarihi görünür kalmalıdır). Kapatmazsan numara yüklediğin görüntünün içinde kalır; görüntüler §7&#39;deki sürede silinir.</p>
+<h3>2.2 Canlı sohbet, yorumlar ve güvenlik</h3>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Nasıl alınır</th>
+<th>Amaç</th>
+<th>Hukuki sebep</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Sohbet içerikleri</strong> (yazdığın mesajlar, gönderdiğin fotoğraflar; iletişim bilgisi içeren mesajlar maskelenir ve aslı saklanmaz)</td>
+<td>Sohbet sırasında</td>
+<td>Canlı sohbet hizmetinin sunulması; şikâyet ve bildirimlerin incelenmesi</td>
+<td>Sözleşmenin ifası (md. 5/2-c); hakkın korunması (md. 5/2-e)</td>
+</tr>
+<tr>
+<td><strong>Seans kayıtları</strong> (talep, kabul, başlama ve bitiş zamanı, süre, ücret ve oranlar, bitiş nedeni, bağlantı durumu)</td>
+<td>Sistem</td>
+<td>Ücretlendirme, kazanç hesabı, uyuşmazlıkta ispat</td>
+<td>Sözleşmenin ifası (md. 5/2-c); hukuki yükümlülük (md. 5/2-ç)</td>
+</tr>
+<tr>
+<td><strong>Kural beyanı kaydı</strong> (canlı sohbet kurallarının sürümü ve onay zamanı)</td>
+<td>Onay anında</td>
+<td>Kuralların kabulünün ispatı</td>
+<td>Hakkın korunması (md. 5/2-e)</td>
+</tr>
+<tr>
+<td><strong>Güvenlik kayıtları</strong> (iletişim bilgisi gönderme denemesi sayacı, seansın kriz işareti, sistem ve kullanıcı bildirimleri, engellemeler)</td>
+<td>Sistem ve kullanıcılar</td>
+<td>Platform dışına çekmenin ve kötüye kullanımın önlenmesi; danışan güvenliği</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Yorumlar ve yanıtlar</strong> (danışanların sana verdiği puan ve yorumlar, yanıtların, yorum bildirimlerin)</td>
+<td>Danışanlar ve sen</td>
+<td>Değerlendirmelerin yayımlanması; kural ihlallerinin incelenmesi</td>
+<td>Sözleşmenin ifası (md. 5/2-c); meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Hesaplanan istatistikler</strong> (puan ortalaması, yorum ve seans sayısı, yanıt süresi, tekrar gelen danışan oranı)</td>
+<td>Sistem hesaplar</td>
+<td>Danışanlara gösterim</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Şikâyet kayıtları</strong> (şikâyet edilen seans, karar, kazanca etkisi)</td>
+<td>Danışan ve yetkili çalışan</td>
+<td>Şikâyetin karara bağlanması</td>
+<td>Sözleşmenin ifası (md. 5/2-c); hakkın korunması (md. 5/2-e)</td>
+</tr>
+<tr>
+<td><strong>Cihaz özeti</strong> (cihazdan türetilen, geri çevrilemeyen kod)</td>
+<td>Uygulama</td>
+<td>Aynı cihazdan sahte yorum ve ücretsiz dakika kötüye kullanımının önlenmesi</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Moderasyon ve işlem kayıtları</strong> (başvuru, belge, kimlik, profil ve sohbet işlemleri; kim yaptı, ne zaman, gerekçe; ret ve askı gerekçeleri)</td>
+<td>Sistem ve yetkili çalışan</td>
+<td>Kuralların uygulanması, denetim</td>
+<td>Meşru menfaat (md. 5/2-f); hakkın korunması (md. 5/2-e)</td>
+</tr>
+<tr>
+<td><strong>Yönetici görüntüleme kaydı</strong> (kimlik görüntüsünü, yasal adını veya ödeme dosyasını kim, ne zaman, hangi gerekçeyle açtı)</td>
+<td>Görüntüleme anında</td>
+<td>Hassas verilere erişimin denetimi</td>
+<td>Hukuki yükümlülük: veri güvenliği tedbirleri (md. 5/2-ç); meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Rıza ve onay kayıtları</strong> (uzman sözleşmesi onayı, bu metnin okunduğu; sürümleriyle)</td>
+<td>Onay anında</td>
+<td>İspat</td>
+<td>Hukuki yükümlülük (md. 5/2-ç); hakkın korunması (md. 5/2-e)</td>
+</tr>
+<tr>
+<td><strong>Bildirimler ve bildirim anahtarı</strong> (başvuru, kimlik, belge, askı, fiyat, yorum, şikâyet, ödeme bildirimleri)</td>
+<td>Sistem; cihazından</td>
+<td>Sana karar ve durum bildirmek</td>
+<td>Sözleşmenin ifası (md. 5/2-c); bildirim izni cihazından verilir</td>
+</tr>
+</tbody></table>
+<h3>2.3 Kazanç ve ödeme</h3>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Nasıl alınır</th>
+<th>Amaç</th>
+<th>Hukuki sebep</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>IBAN</strong> (yalnız Türkiye&#39;de açılmış, bireysel TR IBAN)</td>
+<td>Ödeme hesabı ekranında sen yazarsın</td>
+<td>Kazancının hesabına gönderilmesi</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+<tr>
+<td><strong>Yasal adın ödeme kopyası</strong></td>
+<td>Ayrıca yazmazsın; kimlik doğrulamasındaki yasal ad, ödeme için ayrı bir anahtarla yeniden şifrelenerek hesaba bağlanır</td>
+<td>Ödemenin yasal adına yapılması; başkasına ait hesaba ödemenin önlenmesi</td>
+<td>Sözleşmenin ifası (md. 5/2-c); meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>IBAN&#39;ın son 4 hanesi, banka kodu ve parmak izi</strong> (IBAN&#39;ın geri çevrilemeyen özeti)</td>
+<td>IBAN&#39;dan sistem türetir</td>
+<td>Hesabı tanıma; aynı IBAN&#39;ın iki uzmanda kullanılmasını önleme</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Ödeme hesabı durum kayıtları</strong> (bekliyor, etkin, değiştirildi, iptal; zamanları ve iptal nedeni)</td>
+<td>Sistem ve yetkili çalışan</td>
+<td>Hesap değişikliği bekleme süresi ve güvenlik kontrolleri</td>
+<td>Sözleşmenin ifası (md. 5/2-c); meşru menfaat (md. 5/2-f)</td>
+</tr>
+<tr>
+<td><strong>Belge türü</strong> (fatura veya serbest meslek makbuzu) ve <strong>belge numarası</strong></td>
+<td>Yetkili çalışan girer</td>
+<td>Ödemenin vergi belgesine bağlanması</td>
+<td>Hukuki yükümlülük (md. 5/2-ç)</td>
+</tr>
+<tr>
+<td><strong>Kazanç kayıtları</strong> (seans bazında brüt tutar, KDV, mağaza payı, komisyon, uzman payı, iade düzeltmeleri)</td>
+<td>Sistem</td>
+<td>Kazancının hesaplanması ve gösterilmesi</td>
+<td>Sözleşmenin ifası (md. 5/2-c); hukuki yükümlülük (md. 5/2-ç)</td>
+</tr>
+<tr>
+<td><strong>Ödeme ve mahsup kayıtları</strong> (dönem, tutar, mahsup, vergi kesintisi, net tutar, durum, gönderim tarihi, ödemenin yapıldığı IBAN&#39;ın son 4 hanesi ve banka kodu, banka işlem referansı)</td>
+<td>Sistem ve yetkili çalışan</td>
+<td>Ödemenin yapılması, muhasebe ve vergi yükümlülükleri, uyuşmazlıkta ispat</td>
+<td>Hukuki yükümlülük (md. 5/2-ç); sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+<tr>
+<td><strong>Pro üyelik kayıtları</strong> (satın alma zamanı, üyelik başlangıç ve bitişi, ödenen jeton, durum, kapanış sebebi, iade) ve ilgili jeton hareketleri</td>
+<td>Sistem</td>
+<td>Pro üyeliğin sunulması, komisyon oranının uygulanması, iade</td>
+<td>Sözleşmenin ifası (md. 5/2-c); hukuki yükümlülük (md. 5/2-ç)</td>
+</tr>
+<tr>
+<td><strong>Pro istatistiği</strong> (yalnız kendi tamamlanmış seanslarının özeti: seans/dakika, kazanç, hizmet ve saat dağılımı, farklı ve tekrar gelen danışan <strong>sayısı</strong>, yorum ortalaması)</td>
+<td>Her istekte hesaplanır, kaydedilmez</td>
+<td>Kendi faaliyetini izlemen</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+</tr>
+</tbody></table>
+<p><strong>Toplanmayanlar:</strong> T.C. kimlik numarası, vergi kimlik numarası, banka adı ve şubesi, kart bilgisi ve ayrıca yazılan hesap sahibi adı toplanmaz. Bu numaralar senin düzenlediğin vergi belgesinde yer alır; uygulamaya yalnız belge numarası girilir. Yabancı IBAN, şirket veya ortak hesap IBAN&#39;ı kabul edilmez.</p>
+<p>Pro istatistiğinde danışanların adı, kimliği, yaşı, cinsiyeti, şehri veya özel nitelikli verisi gösterilmez; farklı ve tekrar gelen danışan sayısı az sayıda danışan olduğunda gösterilmez. Başka uzmanların verisi gösterilmez.</p>
+<h2>3. Kimlik verilerin nasıl korunur ve kim görebilir</h2>
+<ul>
+<li>Yasal adın ve kimlik görüntülerin sunucuda <strong>şifrelenerek</strong> (AES-256-GCM) saklanır; uygulama kullanıcılarının bu verilere erişim izni yoktur.</li>
+<li>Yalnız <strong>yönetici rolündeki yetkili kişi</strong>, çok adımlı doğrulamayla (MFA) ve her seferinde <strong>gerekçe yazarak</strong> kimlik görüntülerini ve yasal adını görebilir; her görüntüleme kayda geçer. Moderatörler kimlik görüntülerini ve yasal adını göremez; profil fotoğrafını, belge görsellerini ve belge ön kontrol notlarını inceleme için görebilir.</li>
+<li>Danışanlar, diğer uzmanlar ve sen (yükledikten sonra) görüntüleri veya yasal adı uygulamada göremezsiniz; sen yalnız durumu (yüklendi, inceleniyor, doğrulandı, reddedildi) ve ret gerekçesini görürsün.</li>
+<li>Anonim profil seçersen gerçek adın ve fotoğrafın danışanlara gösterilmez; yasal adın hiçbir zaman profilde yayımlanmaz.</li>
+<li>Görüntüler yüklenmeden önce cihazında yeniden kodlanır; fotoğraftaki konum (GPS) ve cihaz bilgisi (EXIF) kaldırılır.</li>
+</ul>
+<h2>4. Belgelerin yapay zekâ ile ön kontrolü</h2>
+<p>Yüklediğin <strong>belge görselleri</strong> ve beyan ettiğin alanlar (tür, belgeyi veren kurum, başlık, tarih), ön kontrol için yapay zekâ hizmeti <strong>Anthropic&#39;e (ABD)</strong> gönderilir. Yapay zekâ belgenin tutarlılığına ve belgeyi veren kurumun varlığına dair bir not ve puan üretir; <strong>belgeyi onaylamaz veya reddetmez</strong>, kararı yetkili bir kişi verir. Sistem belgedeki kişi adını aramaz; web araması yalnız belgeyi veren kurumun adı için yapılabilir.</p>
+<ul>
+<li><strong>Kimlik belgesi ve selfie Anthropic&#39;e gönderilmez.</strong></li>
+<li>Belgenin üzerinde adın görünebilir; bu durumda aktarım adını da içerir.</li>
+<li>Ön kontrol başarısız olursa sistem belge başına en çok 3 kez dener. Ön kontrol kapatılırsa belgeler Anthropic&#39;e gönderilmez ve doğrudan incelenir.</li>
+<li>Anthropic belgesine göre API üzerinden gönderilen istem ve çıktılar varsayılan olarak saklanmaz ve açık izin olmadan model eğitiminde kullanılmaz; otomatik güvenlik sistemlerince işaretlenen içerik 2 yıla kadar saklanabilir (<a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention">https://platform.claude.com/docs/en/manage-claude/api-and-data-retention</a>, erişim 2026-11-25).</li>
+</ul>
+<h2>5. Ödeme verilerin nasıl korunur ve kim görebilir</h2>
+<ul>
+<li><strong>IBAN ve yasal ad kopyası sunucuda, ödeme için ayrılmış ayrı bir anahtarla şifrelenir</strong> (AES-256-GCM). Düz metin IBAN veritabanına, kayıtlara, hata raporlarına veya panel ekranına yazılmaz.</li>
+<li>Ödeme hesabı eklemek veya değiştirmek için yakın zamanda giriş yapmış olman gerekir; değilse girişini yeniden doğrulaman istenir.</li>
+<li>Etkin hesabın varken yeni IBAN eklersen yeni hesap uygulamada belirtilen bekleme süresinden sonra etkinleşir; bu sürede ödemeler eski hesaba yapılır, bildirim kutun ve anlık bildirimle güvenlik uyarısı alırsın ve bekleyen hesabı iptal edebilirsin. Amaç, hesabının ele geçirilmesi halinde paranın başka hesaba yönlendirilmesini zorlaştırmaktır.</li>
+<li><strong>Sen</strong> uygulamada yalnız IBAN&#39;ının son 4 hanesini ve durumunu görürsün. <strong>Danışanlar, moderatörler ve diğer uzmanlar</strong> ödeme verilerini göremez.</li>
+<li><strong>Yönetici</strong> panelde yalnız son 4 haneyi, banka kodunu, durumları ve tutarları görür. Tam IBAN ve yasal ad kopyası yalnız, ödeme listesi onaylandıktan sonra <strong>gerekçe yazılarak ve çok adımlı doğrulamayla</strong> hazırlanan banka ödeme dosyasında yer alır; dosyanın hazırlanması kayda geçer ve dosya veritabanında saklanmaz. Ödeme listesini hazırlayan kişi onu tek başına onaylayamaz.</li>
+<li>Anlık bildirimlerde IBAN, tutar veya gerekçe yazmaz.</li>
+</ul>
+<h2>6. Verilerin aktarılması</h2>
+<p>Verilerini satmıyoruz ve reklam amacıyla kullanmıyoruz.</p>
+<table>
+<thead>
+<tr>
+<th>Alıcı</th>
+<th>Ülke</th>
+<th>Veri kalemi</th>
+<th>Amaç</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Supabase (veri işleyen)</td>
+<td>Avrupa Birliği (Frankfurt)</td>
+<td>§2&#39;deki tüm veriler (kimlik ve ödeme verileri şifreli)</td>
+<td>Veritabanı, dosya depolama, sunucu işlemleri</td>
+</tr>
+<tr>
+<td>Anthropic (veri işleyen)</td>
+<td>ABD</td>
+<td>Yalnız belge görselleri ve belge alanları (§4)</td>
+<td>Belge ön kontrolü</td>
+</tr>
+<tr>
+<td>Expo (veri işleyen)</td>
+<td>ABD</td>
+<td>Bildirim anahtarı, bildirim metni</td>
+<td>Bildirim gönderimi</td>
+</tr>
+<tr>
+<td>Google / Apple</td>
+<td>ABD ve diğer ülkeler</td>
+<td>Bildirim iletimi; uygulama mağazası işlemleri</td>
+<td>Android ve iPhone bildirimleri; mağaza</td>
+</tr>
+<tr>
+<td>Şirketin çalıştığı banka (bağımsız veri sorumlusu)</td>
+<td>Türkiye</td>
+<td>IBAN, yasal ad, tutar, ödeme referansı</td>
+<td>Ödemenin gönderilmesi</td>
+</tr>
+<tr>
+<td>Şirketin mali müşaviri</td>
+<td>Türkiye</td>
+<td>Ödeme, vergi kesintisi, belge türü ve numarası, tutar, gerektiğinde yasal ad</td>
+<td>Muhasebe ve vergi yükümlülükleri</td>
+</tr>
+<tr>
+<td>Yetkili kamu kurumları</td>
+<td>Türkiye</td>
+<td>Mevzuatın gerektirdiği veri</td>
+<td>Yasal zorunluluk</td>
+</tr>
+</tbody></table>
+<p><strong>Danışanlara</strong> yalnız onaylanmış profil bilgilerin (görünen ad, açık profilde fotoğraf, alanlar, diller, deneyim, tanıtım, çalışma saatleri, fiyatlar, rozetler, onaylanan belge etiketleri), çevrimiçi durumun, istatistiklerin, yorumlara yanıtların, sohbetteki mesajların ve onay ayın (&quot;Üyelik&quot;) gösterilir. Danışana hesap kimliğin değil, ayrı bir profil kimliği verilir. Yasal ad, kimlik görüntüleri, belge görselleri, e-posta, ödeme verileri ve yapay zekâ notları danışanlara hiçbir zaman gösterilmez. Seni kimin favorilerine eklediği sana gösterilmez.</p>
+<p><strong>Yurt dışı aktarım dayanağı:</strong> Yurt dışı aktarım, her sağlayıcı için Kişisel Verileri Koruma Kurulu&#39;nun ilan ettiği <strong>standart sözleşme</strong> ile yapılır; sözleşme imzadan itibaren 5 iş günü içinde Kurum&#39;a bildirilir (md. 9). Standart sözleşmenin imzalanmadığı sağlayıcıda aktarım, sözleşmenin ifası için zorunlu olduğu ölçüde yapılır.</p>
+<h2>7. Saklama süreleri</h2>
+<p>Süreler yönetim ayarlarıdır; değişirse bu metin güncellenir.</p>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Süre</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Kimlik ve selfie görüntüleri</strong></td>
+<td>Kimlik kararından (doğrulandı veya reddedildi) <strong>30 gün</strong> sonra silinir. Karar verilmemişse (başvuru bekliyor, yarım bırakıldı veya geri çekildi) karar verilene veya hesabın silinmesine kadar kalır; başvuruyu geri çekmek görüntüleri silmez. Hesap silinirse hemen silinir. Reddedilen kimlik yeniden yüklenirse süre yeni kararla yeniden başlar</td>
+</tr>
+<tr>
+<td><strong>Yasal ad (kimlik kaydı, şifreli)</strong></td>
+<td>Hesabın açık olduğu sürece; hesabını sildiğinde silinir (ödeme kopyası için aşağıdaki satır)</td>
+</tr>
+<tr>
+<td><strong>Reddedilen belgelerin görselleri</strong></td>
+<td>Ret kararından <strong>90 gün</strong> sonra silinir; belge kaydı (kurum, başlık, ret gerekçesi) dosyasız kalır</td>
+</tr>
+<tr>
+<td><strong>Onaylanan belgelerin görselleri</strong></td>
+<td>Hesabın açık olduğu sürece</td>
+</tr>
+<tr>
+<td><strong>Reddedilen başvurunun dosyaları</strong> (profil fotoğrafı ve belgeler)</td>
+<td>Ret kararından <strong>90 gün</strong> sonra silinir</td>
+</tr>
+<tr>
+<td><strong>Hiçbir kayda bağlanmamış yüklemeler</strong></td>
+<td>Yaklaşık <strong>2 gün</strong> sonra silinir</td>
+</tr>
+<tr>
+<td><strong>Profil bilgileri, belge ön kontrol notları</strong></td>
+<td>Hesabın veya belge kaydının açık olduğu sürece</td>
+</tr>
+<tr>
+<td><strong>Sohbet metni</strong></td>
+<td>Seans bitiminden <strong>180 gün</strong> sonra silinir</td>
+</tr>
+<tr>
+<td><strong>Sohbet fotoğrafları</strong></td>
+<td>Seans bitiminden <strong>30 gün</strong> sonra silinir; açık bir şikâyet varsa şikâyet kapanana kadar, en çok 1 yıl</td>
+</tr>
+<tr>
+<td><strong>Cihaz özeti</strong></td>
+<td><strong>365 gün</strong></td>
+</tr>
+<tr>
+<td><strong>Moderasyon, karar ve yönetici görüntüleme kayıtları; rıza ve onay kayıtları</strong></td>
+<td>Takma adla <strong>10 yıl</strong>; serbest metin gerekçeler <strong>1 yıl</strong></td>
+</tr>
+<tr>
+<td><strong>Etkin IBAN ve yasal ad ödeme kopyası (şifreli)</strong></td>
+<td>Ödeme hesabın etkin olduğu sürece</td>
+</tr>
+<tr>
+<td><strong>Değiştirilen veya iptal edilen IBAN ve ad kopyası (şifreli)</strong></td>
+<td>Değişiklik veya iptalden <strong>180 gün</strong> sonra şifreli alanlar silinir; son 4 hane, banka kodu ve parmak izi kalır</td>
+</tr>
+<tr>
+<td><strong>Hesabını sildiğinde ödeme hesabı</strong></td>
+<td>Bekleyen hesap hemen iptal edilir. Etkin IBAN ve ad kopyası ödenmemiş bakiyen için korunur; hesap silme tarihinden 180 gün geçtiğinde <strong>ve</strong> ödenmemiş kazancın ile açık ödeme kaydın kalmadığında silinir</td>
+</tr>
+<tr>
+<td><strong>Kazanç, ödeme, mahsup ve belge kayıtları; Pro üyelik kayıtları; jeton defteri</strong></td>
+<td><strong>10 yıl</strong> (muhasebe ve vergi mevzuatı); hesap silindiğinde kayıt takma adlı bir uzman numarasıyla durur</td>
+</tr>
+</tbody></table>
+<p><strong>Hesabını silersen</strong> (Hesap &gt; Hesabı sil): uzman profilin, fotoğrafın, belgelerin, kimlik görüntülerin ve kimlik kaydındaki yasal adın silinir; yorumlara verdiğin yanıtlar kaldırılır; etkin Pro üyeliğin iadesiz sona erer. Ödenmemiş bakiyen varsa ödeme hesabı bilgilerin yukarıdaki sürelerle saklanır ve bakiyen <a href="../uzman-sozlesmesi/">Uzman Hizmet ve Platform Sözleşmesi</a> madde 25&#39;e göre ödenir. Muhasebe kayıtları ve takma adlı işlem kayıtları yukarıdaki sürelerle kalır.</p>
+<h2>8. Otomatik işlemler</h2>
+<p>Başvurunun onayı veya reddi, kimlik doğrulama, belge rozeti, şikâyet ve askı kararları <strong>insan</strong> tarafından verilir. Belge ön kontrolü yalnız yardımcı bir işarettir. Profil metnindeki ve yorum yanıtlarındaki iletişim bilgisi veya yasaklı ifadeler kayıt sırasında otomatik denetimle tespit edilir ve kayıt reddedilir; sohbette iletişim bilgisi otomatik maskelenir. Ödeme listesi belirli günlerde otomatik bir ön liste olarak hazırlanır (kazanç toplamı, mahsup, en düşük tutar kontrolü); ön liste ödeme yapmaz, yetkili kişiler inceler ve onaylar. Bu işlemlerin sonucuna <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> adresinden itiraz edebilirsin (md. 11/1-g).</p>
+<h2>9. Bildirimlerin</h2>
+<p>Uzman olarak aldığın bildirimler (sohbet talebi, sohbet gelişmeleri, ödeme ve hesap durumu) işlem bildirimleridir; Bildirim ayarları&#39;ndan konu konu kapatabilirsin. Sohbet talebi bildirimini kapatırsan talepleri kaçırabilirsin; talepler uygulamada Talepler ekranında görünür ve kendi süresi içinde zaman aşımına uğrar.</p>
+<h2>10. KVKK md. 11 hakların</h2>
+<p>Şirkete başvurarak: verinin işlenip işlenmediğini öğrenme; bilgi talep etme; amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme; yurt içinde/dışında aktarıldığı üçüncü kişileri bilme; eksik/yanlış işlenmişse düzeltilmesini isteme; md. 7 çerçevesinde silinmesini/yok edilmesini isteme ve bunların aktarılan üçüncü kişilere bildirilmesini isteme; otomatik sistemlerle analiz sonucu aleyhine çıkan sonuca itiraz etme; kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme.</p>
+<ul>
+<li><strong>Erişim:</strong> Hesabında &quot;Verilerimi indir&quot; ile kimlik durumun, ödeme hesabı bilgin (durum, son 4 hane, tarihler), belge türün, kazanç dökümün ve ödeme geçmişin dışa aktarılır. Yasal ad, kimlik görüntüleri, tam IBAN, banka kodu ve parmak izi bu dosyada yer almaz; bunları ve Pro üyelik kayıtlarını başvuru yoluyla isteyebilirsin.</li>
+<li><strong>Düzeltme:</strong> IBAN&#39;ı değiştirmek için yeni IBAN eklersin; yeni hesap bekleme süresinden sonra etkinleşir.</li>
+<li><strong>Silme:</strong> Ödenmemiş bakiyen varken ödeme hesabının silinmesi ödemenin yapılamaması sonucunu doğurur; kazancın silinmez. Muhasebe ve vergi mevzuatı gereği saklanması gereken kayıtlar silme talebine rağmen saklanır.</li>
+</ul>
+<p><strong>Başvuru:</strong> Uygulamada kayıtlı e-postandan <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a> adresine veya Şirket adresine (Ahmetli Mah. Gamlı Sk. No: 5 Şile / İstanbul) yazılı olarak. Başvurular en geç 30 gün içinde yanıtlanır. Şikâyet hakkın: Kişisel Verileri Koruma Kurulu.</p>
+<h2>11. Gönüllülük ve sonuçlar</h2>
+<p>Uzman olmak isteğe bağlıdır. Kimlik doğrulama için gereken veriler verilmezse başvuru tamamlanamaz. Belge yüklememek başvuruyu engellemez; yalnız &quot;Belgesi incelendi&quot; rozeti verilmez. IBAN vermek isteğe bağlıdır; ancak IBAN vermezsen veya ödeme hesabın etkin değilse kazancın ödenemez, sonraki döneme kalır ve silinmez.</p>
+<h2>12. Değişiklikler ve iletişim</h2>
+<p>Metin güncellenirse yeni sürüm sana uygulamada gösterilir ve yeniden &quot;okudum&quot; onayın istenir. İletişim: TAROT CASSANDRA PROFESYONEL DANIŞMANLIK HİZMETLERİ VE TİCARET LİMİTED ŞİRKETİ · Ahmetli Mah. Gamlı Sk. No: 5 Şile / İstanbul · <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a></p>
+
+
+</article>
+<footer>© 2026 Tarot Cassandra · <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a></footer>
+</main>
+</body>
+</html>
