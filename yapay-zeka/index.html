@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yapay Zekâ ile Yorum Onayı · Tarot Cassandra</title>
+<meta name="description" content="Tarot Cassandra uygulaması: Yapay Zekâ ile Yorum Onayı">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<link rel="icon" href="../logo.png">
+<style>
+:root{--bg:#160F1D;--plum:#321E43;--surface:#22152E;--gold:#D4AF37;--champagne:#E9DFC9;--lavender:#C9BBD6;--cream:#F9F8F6;--border:rgba(212,175,55,.35)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--lavender);font:300 17px/1.7 Jost,system-ui,sans-serif}
+.glow{position:fixed;inset:-40vh 0 auto;height:80vh;background:radial-gradient(closest-side,rgba(50,30,67,.9),transparent);pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:40px 16px 64px}
+header{text-align:center;margin-bottom:32px}
+header img{width:140px;height:auto}
+.brand{font:600 26px/1.2 "Cormorant Garamond",serif;letter-spacing:4px;color:var(--champagne);margin:8px 0 4px}
+.tag{font:500 11px/1 Jost,sans-serif;letter-spacing:3px;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-top:20px}
+nav a{color:var(--gold);text-decoration:none;font-weight:500;font-size:14px;letter-spacing:1px}
+nav a[aria-current]{border-bottom:1px solid var(--gold)}
+article{background:var(--surface);border:1px solid var(--border);border-radius:2px;padding:28px 24px}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;color:var(--cream);line-height:1.25}
+h1{font-size:32px;margin-top:0}
+h2{font-size:24px;margin-top:2em;padding-top:.5em;border-top:1px solid var(--border)}
+strong{color:var(--cream);font-weight:500}
+a{color:var(--gold)}
+em{color:var(--champagne)}
+table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--cream);font-weight:500;background:rgba(50,30,67,.6)}
+footer{text-align:center;font-size:13px;margin-top:32px;opacity:.75}
+@media (max-width:520px){article{padding:20px 16px}h1{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+<header>
+<a href="../"><img src="../logo.png" alt="Tarot Cassandra logosu"></a>
+<div class="brand">TAROT CASSANDRA</div>
+<div class="tag">HİÇBİR ŞEY TESADÜF DEĞİLDİR</div>
+<nav><a href="../gizlilik/">Gizlilik</a><a href="../kosullar/">Kullanım Koşulları</a><a href="../hesap-silme/">Hesap Silme</a><a href="../kvkk/">KVKK</a><a href="../riza-ozel/">Açık Rıza (Özel Nitelikli)</a><a href="../riza-hafiza/">Açık Rıza (Hafıza)</a><a href="../yapay-zeka/" aria-current="page">Yapay Zekâ Onayı</a><a href="../eglence-bildirimi/">Eğlence Bildirimi</a></nav>
+</header>
+<article>
+<h1>Yapay Zekâ ile Yorum Onayı</h1>
+<p><em>Metin tarihi: 27 Kasım 2026</em></p>
+<!-- Sahip onayıyla kesinleşti (K100, A2-3, A3, A5-2); avukat incelemesi önerilir. legal_documents.kind = ai_transfer_consent. İlk siparişten önce uygulama içinde gösterilen onay metninin yerine geçer; mevcut ekran metni bununla karşılaştırılmalıdır. Bu sayfa web sitesine eklenecekse scripts/build-site.mjs güncellenmelidir. -->
+
+<p>İlk fal siparişinden önce şunları bilmen ve onaylaman gerekir:</p>
+<ol>
+<li><strong>Yorumları yapay zekâ yazar.</strong> Fal yorumları, &quot;Cassandra&quot; karakteriyle Anthropic (ABD) firmasının Claude modelleri tarafından otomatik olarak hazırlanır; eğlence amaçlıdır.</li>
+<li><strong>Gönderilen veriler.</strong> Fal formuna yazdıkların, yüklediğin fotoğraflar ve (açtıysan) hafıza ve profil bilgilerin yorum yazılabilmesi için yurt dışına, Anthropic&#39;e gönderilir. Aktarım Kurul&#39;un standart sözleşmesiyle, bu sözleşmenin imzalanmadığı hâllerde sözleşmenin ifası için zorunlu ölçüde ve bu onayınla yapılır.</li>
+<li><strong>Güvenlik taraması.</strong> Yorumdan önce yazdıkların ve fotoğraf, kriz veya reşit olmayan işareti ile fotoğraf uygunluğu bakımından otomatik taranır. Kriz işareti varsa fal yazılmaz, 112 gösterilir ve ücret iade edilir; sonuç olarak yalnızca bir işaret ve iade kaydı tutulur, yazdığın metin bu amaçla saklanmaz ve kriz profili oluşturulmaz. Sistem yanılabilir.</li>
+<li><strong>Özel nitelikli bilgi.</strong> Sağlık gibi bilgileri yazmak zorunda değilsin; yazarsan yalnız bu yorum için işlenir, hafızaya alınmaz.</li>
+<li>Bu onayı vermezsen yapay zekâ fal hizmetini kullanamazsın; hesabın ve diğer ekranlar çalışır.</li>
+</ol>
+<p>Ayrıntı: <a href="../gizlilik/">Gizlilik Politikası</a> ve <a href="../kvkk/">KVKK Aydınlatma Metni</a>.</p>
+<p>[ ] Okudum; girdilerimin ve fotoğraflarımın yapay zekâ hizmetine yurt dışına gönderilmesine ve güvenlik taramasına onay veriyorum.</p>
+
+
+</article>
+<footer>© 2026 Tarot Cassandra · <a href="mailto:info@tarotcassandra.com">info@tarotcassandra.com</a></footer>
+</main>
+</body>
+</html>
